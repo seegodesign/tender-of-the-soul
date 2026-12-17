@@ -6,7 +6,7 @@
   "hero": {
     "eyebrow": "Sessions",
     "title": "A place to slow down and listen.",
-    "introduction": "Collaborative, gently paced Hakomi sessions for adults, online or in person from a private home office on Kauaʻi."
+    "introduction": "Collaborative, gently paced Hakomi sessions for adults and couples, online or in person from a private home office on Kauaʻi."
   },
   "details": [
     {
@@ -53,7 +53,7 @@
       },
       {
         "heading": "Integration",
-        "body": "Wrapping it all up. What did you discover that was important or notable? How can we make room practically as well as internally for any new insights?"
+        "body": "Wrapping it all up. What did you discover that was important or notable? How can we make room for any new insights internally and practically?"
       }
     ]
   },
@@ -65,10 +65,10 @@
     "paragraphTwo": "No previous experience with mindfulness, somatic work, or therapy is needed."
   },
   "firstSession": {
-    "eyebrow": "Your first session",
-    "heading": "An invitation to experience yourself differently.",
-    "statement": "The first session offers a compassionate place to slow down, connect with what is alive inside, and begin noticing what may be asking to move, soften, or be met.",
+    "buttonLabel": "Begin a Conversation",
     "body": "There is no expectation of a dramatic breakthrough. We will also make room for questions, context, and a conversation about what support might feel useful.",
-    "buttonLabel": "Begin a Conversation"
+    "statement": "The first session offers a compassionate place to slow down, connect with what is alive inside, and begin noticing what may be asking to move, soften, or be met.",
+    "heading": "An invitation to experience yourself differently.",
+    "eyebrow": "Your first session"
   }
 }
