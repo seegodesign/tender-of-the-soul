@@ -5,7 +5,7 @@ publishDate: 2026-12-18
 updatedDate: ''
 author: Elana
 excerpt: “The line dividing good and evil cuts through the heart of every human being.” Aleksandr Solzhenitsyn, Soviet dissident
-featuredImage: ''
+featuredImage: /images/uploads/Woman and Stranger in the Mirror.avif
 featuredImageAlt: ''
 category: Dream Interpretation
 tags: []
@@ -21,7 +21,7 @@ Symbolically, we might say that there is something in my paternal jewish line ha
 f\*$%ing work have I done on my inner masculine, on my holocaust survival trauma, etc?!! All the ways I feel thwarted in my ability to manifest, create and activate overwhelmed me and I felt powerless in the face of it all, abandoned by grace and thrown out of the garden (again!) 
 
 Then, on a walk working through my initial emotional reaction to all this, I thought more about what the thing could be that might be possessing my father’s line, that hasn’t been metabolized. Since all this drama is inside me, I thought about how much charge I have been holding lately around certain political issues, and how much time I have been spending in my head having online debates with people who disagree with me.
- 
+
 The moment that I identified the charge as mine, it flipped and the “Ah hah’s” started to arrive. The possession mirrored to my uncle in the dream became a familiar energetic of the men in my family, who are very susceptible to extreme political and personal positions characterized by rage, power plays and control. While what the masculine hasn’t been able to metabolize is its helplessness and powerlessness in the face of huge worldwide traumatic events that effected our family very personally. The words, “helpless” or “powerless” or “surrender” are anathema to them, and cannot be admitted to or engaged with on any level. This was so exaggerated with my dad, that after 10 years of cancer, and as a trial lawyer for over 50 years, he didn’t leave a will or make any arrangements for his death. He could never admit to himself or anyone else that he might not be immortal. That would have been a sign of weakness. 
 
 So my inheritance as a woman with that paternal complex has been the total repression of all vulnerability, on a survival level. So of course, I was born in a small, fragile, female highly sensitive body as a neurodivergent empath! Oh the inner conflict that rages still between these two opposing currents! I struggle to get them just to recognize one another, much less be in relationship. It’s like the microcosm of the Israel-Palestine conflict! And as I was realizing this on my walk, it hit me anew how in that conflict as in so many other external conflicts in the world, we are still playing power chicken, and no one is talking about how this is all a reflection of what is happening in our internal worlds. 
