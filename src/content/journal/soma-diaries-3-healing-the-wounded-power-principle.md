@@ -11,7 +11,7 @@ category: Dream Interpretation
 tags: []
 seoTitle: ''
 metaDescription: ''
-draft: true
+draft: false
 ---
 
 I had a dream the other night about the men in my family: dad, uncle, brother. In the dream we’re taking my dad for his next cancer treatment, and it’s not going well. In the waiting room, he starts to throw up and we know something bad is going to happen. (In waking life, he died of a brain tumor 12 years ago.) My uncle looks in the mirror and starts making spastic movements and sounds as if possessed. 
