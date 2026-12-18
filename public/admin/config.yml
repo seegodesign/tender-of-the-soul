@@ -11,10 +11,10 @@ display_url: https://https://tenderofthesoul.com
 logo_url: /favicon.svg
 
 collections:
-  - name: blog
-    label: Blog posts
-    label_singular: Blog post
-    folder: src/content/blog
+  - name: journal
+    label: Journal posts
+    label_singular: Journal post
+    folder: src/content/journal
     create: true
     extension: md
     slug: "{{title}}"
@@ -27,7 +27,7 @@ collections:
       - { label: Excerpt, name: excerpt, widget: text, hint: "Press Enter for a line break. Blank lines add space between paragraphs on the journal list and post page." }
       - { label: Featured image, name: featuredImage, widget: image, required: false }
       - { label: Featured image alt text, name: featuredImageAlt, widget: string, required: false }
-      - { label: Category, name: category, widget: string }
+      - { label: Category, name: category, widget: string, required: false }
       - { label: Tags, name: tags, widget: list, required: false }
       - { label: SEO title, name: seoTitle, widget: string, required: false }
       - { label: Meta description, name: metaDescription, widget: text, required: false }

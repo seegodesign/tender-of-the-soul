@@ -3,8 +3,8 @@ import { glob } from 'astro/loaders';
 
 const emptyToUndefined = (value: unknown) => (value === '' ? undefined : value);
 
-const blog = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/blog' }),
+const journal = defineCollection({
+  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/journal' }),
   schema: z.object({
     title: z.string(),
     publishDate: z.coerce.date(),
@@ -13,7 +13,7 @@ const blog = defineCollection({
     excerpt: z.string(),
     featuredImage: z.preprocess(emptyToUndefined, z.string().optional()),
     featuredImageAlt: z.preprocess(emptyToUndefined, z.string().optional()),
-    category: z.string(),
+    category: z.preprocess(emptyToUndefined, z.string().optional()),
     tags: z.array(z.string()).default([]),
     seoTitle: z.preprocess(emptyToUndefined, z.string().optional()),
     metaDescription: z.preprocess(emptyToUndefined, z.string().optional()),
@@ -32,4 +32,4 @@ const legal = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/legal' }),
   schema: z.object({ title: z.string(), seoTitle: z.string(), eyebrow: z.string(), introduction: z.string(), updatedLabel: z.string().optional(), order: z.number() })
 });
-export const collections = { blog, faqs, testimonials, legal };
+export const collections = { journal, faqs, testimonials, legal };

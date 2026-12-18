@@ -2,7 +2,7 @@
 import { getCollection, render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 export async function getStaticPaths() {
-  const posts = await getCollection("blog", ({ data }) => !data.draft);
+  const posts = await getCollection("journal", ({ data }) => !data.draft);
   return posts.map((post) => ({ params: { id: post.id }, props: { post } }));
 }
 const { post } = Astro.props;
@@ -19,7 +19,7 @@ import journal from "../../data/journal.json";
     <header class="article-head">
       <div class="narrow">
         <p class="eyebrow">
-          {post.data.category} · {
+          {post.data.category && `${post.data.category} ·`} {
             post.data.publishDate.toLocaleDateString("en-US", {
               month: "long",
               day: "numeric",
@@ -33,7 +33,7 @@ import journal from "../../data/journal.json";
     >
       <p>{journal.authorPrefix} {post.data.author}</p><a
         class="text-link"
-        href="/blog">← {journal.backLabel}</a>
+        href="/journal">← {journal.backLabel}</a>
     </footer>
   </article>
 </BaseLayout>

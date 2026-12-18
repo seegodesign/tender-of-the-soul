@@ -2,7 +2,7 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHero from "../../components/PageHero.astro";
-const posts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
+const posts = (await getCollection("journal", ({ data }) => !data.draft)).sort(
   (a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf(),
 );
 import page from "../../data/journal.json";
@@ -19,7 +19,7 @@ import page from "../../data/journal.json";
       {
         posts.map((post, i) => (
           <article>
-            <a href={`/blog/${post.id}/`}>
+            <a href={`/journal/${post.id}/`}>
               <>
                 <div class="visual">
                   {post.data.featuredImage ? (
@@ -34,7 +34,7 @@ import page from "../../data/journal.json";
                 <div>
                   <>
                     <p class="meta">
-                      {post.data.category} ·{" "}
+                      {post.data.category && `${post.data.category} ·`}{" "}
                       {post.data.publishDate.toLocaleDateString("en-US", {
                         month: "long",
                         day: "numeric",
