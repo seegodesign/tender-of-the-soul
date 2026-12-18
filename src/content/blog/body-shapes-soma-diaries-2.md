@@ -1,5 +1,5 @@
 ---
-title: 'Body Shapes - Soma Diaries #2'
+title: Body Shapes
 slug: ''
 publishDate: 2026-11-24
 updatedDate: 2026-11-24
