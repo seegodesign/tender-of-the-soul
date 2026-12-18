@@ -1,5 +1,5 @@
 ---
-title: 'Soma Diaries #3 - Healing The Wounded Power Principle'
+title: Healing The Wounded Power Principle
 slug: ''
 publishDate: 2026-12-18
 updatedDate: ''
